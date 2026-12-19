@@ -1,10 +1,10 @@
-name = "nibedan-pati-portfolio"
+name = "nibedan-pati-maximalist-portfolio"
 type = "javascript"
 compatibility_date = "2024-01-01"
 
 # Cloudflare Pages Configuration
 [env.production]
-name = "nibedan-pati-portfolio-prod"
+name = "nibedan-pati-maximalist-portfolio-prod"
 
 # Cache rules for static assets
 [[rules]]

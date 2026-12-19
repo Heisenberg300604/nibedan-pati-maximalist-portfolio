@@ -36,7 +36,7 @@ A personal **alternative, maximalist portfolio** website showcasing projects, ex
 ## 📁 Project Structure
 
 ```
-nibedan-pati-portfolio/
+nibedan-pati-maximalist-portfolio/
 ├── index.html              # Main portfolio page
 ├── assets/                 # Images and static files
 │   └── projects/          # Project thumbnails
@@ -44,7 +44,8 @@ nibedan-pati-portfolio/
 ├── js/                    # JavaScript files
 ├── README.md              # This file
 ├── .gitignore             # Git ignore rules
-└── wrangler.toml          # Cloudflare Pages config (if using Workers)
+├── wrangler.toml          # Cloudflare Pages config
+└── .github/workflows/     # GitHub Actions workflows
 ```
 
 ## 🛠️ Setup Instructions
@@ -53,8 +54,8 @@ nibedan-pati-portfolio/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Heisenberg300604/nibedan-pati-portfolio.git
-   cd nibedan-pati-portfolio
+   git clone https://github.com/Heisenberg300604/nibedan-pati-maximalist-portfolio.git
+   cd nibedan-pati-maximalist-portfolio
    ```
 
 2. **Start a local server** (Python)
@@ -75,15 +76,15 @@ nibedan-pati-portfolio/
 
 1. **Create a GitHub repository**
    - Go to [GitHub](https://github.com/new)
-   - Create a new repo: `nibedan-pati-portfolio`
+   - Create a new repo: `nibedan-pati-maximalist-portfolio`
    - Choose public
 
 2. **Push code to GitHub**
    ```bash
-   git remote add origin https://github.com/Heisenberg300604/nibedan-pati-portfolio.git
+   git remote add origin https://github.com/Heisenberg300604/nibedan-pati-maximalist-portfolio.git
    git branch -M main
    git add .
-   git commit -m "Initial portfolio commit"
+   git commit -m "Initial maximalist portfolio commit"
    git push -u origin main
    ```
 
@@ -91,7 +92,7 @@ nibedan-pati-portfolio/
    - Go to [Cloudflare Dashboard](https://dash.cloudflare.com)
    - Select "Pages" → "Create a project"
    - Connect your GitHub account
-   - Select `nibedan-pati-portfolio` repo
+   - Select `nibedan-pati-maximalist-portfolio` repo
    - Build settings:
      - **Framework preset:** None
      - **Build command:** (leave empty - static site)
@@ -118,7 +119,7 @@ If you prefer using Wrangler CLI:
 
 3. **Deploy**
    ```bash
-   wrangler pages deploy . --project-name=nibedan-pati-portfolio
+   wrangler pages deploy . --project-name=nibedan-pati-maximalist-portfolio
    ```
 
 ## 📝 Adding Your Project Images
