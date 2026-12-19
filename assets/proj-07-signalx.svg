@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200" width="1000" height="1200">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#ff3b1d" stop-opacity=".24"/>
+      <stop offset="60%" stop-color="#111114" stop-opacity=".95"/>
+      <stop offset="100%" stop-color="#08080a"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#f3f1ea" fill-opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#08080a"/>
+  <rect width="100%" height="100%" fill="url(#g)"/>
+  <rect width="100%" height="100%" fill="url(#dots)"/>
+  <circle cx="500" cy="600" r="70" fill="none" stroke="#ff3b1d" stroke-opacity="0.46" stroke-dasharray="8 8"/><circle cx="500" cy="600" r="130" fill="none" stroke="#ff3b1d" stroke-opacity="0.34" stroke-dasharray="8 8"/><circle cx="500" cy="600" r="190" fill="none" stroke="#ff3b1d" stroke-opacity="0.22" stroke-dasharray="8 8"/><circle cx="500" cy="600" r="250" fill="none" stroke="#ff3b1d" stroke-opacity="0.10" stroke-dasharray="8 8"/><line x1="500" y1="600" x2="675" y2="480" stroke="#ff3b1d" stroke-width="3"/>
+  <text x="48" y="76" fill="#ff3b1d" font-family="Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="4">07 // IIT DELHI 1ST PLACE</text>
+  <text x="48" y="1095" fill="#f3f1ea" font-family="Impact, Arial Black, sans-serif" font-size="76" letter-spacing="1">SIGNAL-X</text>
+  <text x="48" y="1142" fill="#807f78" font-family="Arial, sans-serif" font-weight="600" font-size="20" letter-spacing="3">YOLOV8 · OPENCV · FLASK · MAPMYINDIA</text>
+</svg>
