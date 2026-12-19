@@ -39,13 +39,9 @@ A personal **alternative, maximalist portfolio** website showcasing projects, ex
 nibedan-pati-maximalist-portfolio/
 ├── index.html              # Main portfolio page
 ├── assets/                 # Images and static files
-│   └── projects/          # Project thumbnails
-├── css/                   # Stylesheets
-├── js/                    # JavaScript files
+│   └── projects/          # Project SVG assets (12 files)
 ├── README.md              # This file
-├── .gitignore             # Git ignore rules
-├── wrangler.toml          # Cloudflare Pages config
-└── .github/workflows/     # GitHub Actions workflows
+└── .gitignore             # Git ignore rules
 ```
 
 ## 🛠️ Setup Instructions
@@ -72,55 +68,29 @@ nibedan-pati-maximalist-portfolio/
 
 ## 🚀 Deployment to Cloudflare Pages
 
-### Option 1: Using GitHub Integration (Recommended)
+### Using GitHub Integration (Recommended)
 
-1. **Create a GitHub repository**
+1. **Create GitHub Repository**
    - Go to [GitHub](https://github.com/new)
    - Create a new repo: `nibedan-pati-maximalist-portfolio`
-   - Choose public
+   - Set to **Public**
 
-2. **Push code to GitHub**
-   ```bash
-   git remote add origin https://github.com/Heisenberg300604/nibedan-pati-maximalist-portfolio.git
-   git branch -M main
-   git add .
-   git commit -m "Initial maximalist portfolio commit"
-   git push -u origin main
-   ```
-
-3. **Connect to Cloudflare Pages**
+2. **Connect to Cloudflare Pages**
    - Go to [Cloudflare Dashboard](https://dash.cloudflare.com)
-   - Select "Pages" → "Create a project"
-   - Connect your GitHub account
-   - Select `nibedan-pati-maximalist-portfolio` repo
-   - Build settings:
-     - **Framework preset:** None
-     - **Build command:** (leave empty - static site)
-     - **Build output directory:** `/` (root)
-   - Click "Save and Deploy"
+   - Select **Pages** → **Create a project**
+   - Choose **Connect to Git**
+   - Authenticate and select `nibedan-pati-maximalist-portfolio`
+   - **Build Settings:**
+     - Framework preset: **None** (static site)
+     - Build command: (leave empty)
+     - Build output directory: (leave empty or use `/`)
+   - Click **Save and Deploy**
 
-4. **Custom Domain** (Optional)
+3. **Custom Domain** (Optional)
    - In Cloudflare Pages settings, add your custom domain
-   - Update your domain's nameservers to Cloudflare (if needed)
+   - Update domain nameservers to Cloudflare if needed
 
-### Option 2: Direct Upload with Wrangler
-
-If you prefer using Wrangler CLI:
-
-1. **Install Wrangler**
-   ```bash
-   npm install -g wrangler
-   ```
-
-2. **Login to Cloudflare**
-   ```bash
-   wrangler login
-   ```
-
-3. **Deploy**
-   ```bash
-   wrangler pages deploy . --project-name=nibedan-pati-maximalist-portfolio
-   ```
+**That's it!** Your site will deploy automatically on every push to `main`.
 
 ## 📝 Adding Your Project Images
 
